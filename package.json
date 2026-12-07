@@ -1,0 +1,38 @@
+{
+  "name": "opencode-open-directory",
+  "version": "0.1.0",
+  "description": "OpenCode TUI plugin command that opens the current project folder in the OS file manager.",
+  "keywords": [
+    "opencode",
+    "plugin",
+    "tui",
+    "file-manager",
+    "directory",
+    "reveal",
+    "xdg-open"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Echeq/opencode-open-directory.git"
+  },
+  "homepage": "https://github.com/Echeq/opencode-open-directory#readme",
+  "bugs": {
+    "url": "https://github.com/Echeq/opencode-open-directory/issues"
+  },
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./tui": "./src/tui.ts"
+  },
+  "files": [
+    "src",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test test/"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
